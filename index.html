@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeartOS — Abduqodir AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Particle background canvas -->
+        <canvas id="bgCanvas" class="bg-canvas"></canvas>
+        
+        <!-- Terminal Background -->
+        <div class="terminal-bg"></div>
+        
+        <!-- Main Chat Interface -->
+        <div class="chat-container">
+            <div class="chat-header">
+                <div class="heart-icon">❤️</div>
+                <div class="header-text">
+                    <h1>HeartOS</h1>
+                    <p>Abduqodir AI</p>
+                    <p class="tagline">“Bu oddiy chatbot emas… bu yuragimning sun’iy nusxasi.”</p>
+                </div>
+            </div>
+
+            <!-- Chat Messages -->
+            <div class="chat-messages" id="chatMessages">
+                <!-- Messages will be added here dynamically -->
+            </div>
+
+            <!-- Input Area -->
+            <div class="chat-input-area" id="inputArea" style="display: none;">
+                <div class="input-options" id="inputOptions">
+                    <!-- Options will be added here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Action Buttons -->
+        <div class="action-buttons" id="actionButtons" style="display: none;">
+            <button class="btn btn-yes" id="yesBtn">❤️ Ha</button>
+            <button class="btn btn-no" id="noBtn">❌ Yo'q</button>
+        </div>
+
+        <!-- Telegram Link -->
+        <div class="telegram-section" id="telegramSection" style="display: none;">
+            <a href="https://t.me/Abduqodir_6655" class="telegram-btn" target="_blank">
+                📱 Telegram orqali gaplashish
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
